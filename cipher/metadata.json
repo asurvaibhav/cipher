@@ -1,0 +1,6 @@
+{
+  "name": "CIPHER",
+  "description": "CIPHER — Personal AI Desktop Companion for Windows 10/11 built with Python and PySide6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

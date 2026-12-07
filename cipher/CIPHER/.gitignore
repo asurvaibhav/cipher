@@ -1,0 +1,42 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Databases & Runtime State
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+logs/*.log
+logs/*.jsonl
+browser_profile/
+data/
+
+# Testing & Build
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.spec
+!packaging/*.spec
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
